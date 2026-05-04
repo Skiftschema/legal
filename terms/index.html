@@ -1,0 +1,279 @@
+<!DOCTYPE html>
+<html lang="sv">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Användarvillkor — Skiftschema</title>
+  <style>
+    :root {
+      --navy: #050E1D;
+      --accent: #2A5C9E;
+      --accent-light: #4A82C4;
+      --text: #1a1a2e;
+      --muted: #5a6478;
+      --border: #e2e8f0;
+      --bg: #f8fafc;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.75;
+      font-size: 16px;
+    }
+    header {
+      background: var(--navy);
+      color: #fff;
+      padding: 2.5rem 1.5rem;
+      text-align: center;
+    }
+    header .logo {
+      font-size: 0.75rem;
+      letter-spacing: 0.15em;
+      text-transform: uppercase;
+      color: rgba(255,255,255,0.5);
+      margin-bottom: 0.5rem;
+    }
+    header h1 { font-size: 1.75rem; font-weight: 700; }
+    header .subtitle { color: rgba(255,255,255,0.55); font-size: 0.875rem; margin-top: 0.4rem; }
+    .container { max-width: 720px; margin: 0 auto; padding: 3rem 1.5rem 5rem; }
+    .meta {
+      display: flex; gap: 1.5rem; flex-wrap: wrap;
+      font-size: 0.825rem; color: var(--muted);
+      border-left: 3px solid var(--accent);
+      padding-left: 1rem; margin-bottom: 2.5rem;
+    }
+    .intro {
+      background: #fff; border: 1px solid var(--border);
+      border-radius: 10px; padding: 1.25rem 1.5rem;
+      font-size: 0.95rem; color: var(--muted);
+      margin-bottom: 2.5rem; line-height: 1.6;
+    }
+    section { margin-bottom: 2.25rem; }
+    h2 {
+      font-size: 1.05rem; font-weight: 700; color: var(--navy);
+      margin-bottom: 0.75rem;
+      display: flex; align-items: baseline; gap: 0.6rem;
+    }
+    h2 .num {
+      display: inline-flex; align-items: center; justify-content: center;
+      width: 1.65rem; height: 1.65rem;
+      background: var(--accent); color: #fff;
+      border-radius: 50%; font-size: 0.7rem; font-weight: 800;
+      flex-shrink: 0; position: relative; top: 0.05rem;
+    }
+    p { margin-bottom: 0.75rem; font-size: 0.95rem; }
+    p:last-child { margin-bottom: 0; }
+    ul { margin: 0.5rem 0 0.75rem 1.25rem; font-size: 0.95rem; }
+    ul li { margin-bottom: 0.3rem; }
+    .callout {
+      background: #fffbeb; border: 1px solid #fcd34d;
+      border-radius: 8px; padding: 0.875rem 1.1rem;
+      font-size: 0.875rem; color: #78350f; margin: 0.75rem 0;
+    }
+    .divider { border: none; border-top: 1px solid var(--border); margin: 2rem 0; }
+    .contact-box {
+      background: var(--navy); color: rgba(255,255,255,0.85);
+      border-radius: 10px; padding: 1.5rem; font-size: 0.9rem;
+    }
+    .contact-box a { color: var(--accent-light); text-decoration: none; }
+    .contact-box a:hover { text-decoration: underline; }
+    footer {
+      text-align: center; font-size: 0.8rem; color: var(--muted);
+      padding: 2rem 1.5rem; border-top: 1px solid var(--border);
+    }
+    footer a { color: var(--accent); text-decoration: none; }
+    footer a:hover { text-decoration: underline; }
+    a { color: var(--accent); }
+    @media (max-width: 480px) {
+      header h1 { font-size: 1.4rem; }
+      .container { padding: 2rem 1.1rem 4rem; }
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <div class="logo">Skiftschema</div>
+  <h1>Användarvillkor</h1>
+  <div class="subtitle">Gäller för Android-appen Skiftschema</div>
+</header>
+
+<div class="container">
+
+  <div class="meta">
+    <span>Senast uppdaterad: maj 2026</span>
+    <span>Version 2.3</span>
+    <span>Språk: Svenska</span>
+  </div>
+
+  <div class="intro">
+    Dessa användarvillkor ("Villkor") gäller mellan dig ("användaren") och
+    Skiftschema ("vi", "oss") för användning av appen <strong>Skiftschema</strong>
+    på Android. Genom att använda appen godkänner du dessa Villkor i sin helhet.
+    Om du inte godkänner dem ska du avinstallera appen.
+  </div>
+
+  <section>
+    <h2><span class="num">1</span> Om appen</h2>
+    <p>
+      Skiftschema är en schemaapp för skiftarbetare vid SSAB Oxelösund.
+      Appen visar 3-skiftsscheman (Lag 1–5) och 2-skiftsscheman (Lag 6A–6C),
+      inklusive OB-ersättning, löneuppskattning, väderprognos och skiftpåminnelser.
+    </p>
+  </section>
+
+  <section>
+    <h2><span class="num">2</span> Data vi lagrar</h2>
+    <p>Appen lagrar följande information <strong>lokalt på din enhet</strong>:</p>
+    <ul>
+      <li>Valt schema och lag (Lag 1–5 eller 6A–6C)</li>
+      <li>Lön, skattekod och semesterdagar för löneberäkning</li>
+      <li>Anpassade händelser (övertid, möten, sjukdag m.m.)</li>
+      <li>Appinställningar — tema, notiser, skiftfärger, väderort</li>
+      <li>Provperiodens aktiveringsdatum och köpstatus</li>
+    </ul>
+    <p>
+      Vid prenumeration lagras även följande i <strong>Firebase Firestore</strong>
+      kopplat till ditt anonyma konto:
+    </p>
+    <ul>
+      <li>Prenumerationsstatus och utgångsdatum</li>
+      <li>Provperiodens aktiveringsdatum</li>
+      <li>Eventuell serverbeviljad förlängningstid</li>
+    </ul>
+    <p>
+      Vi använder <strong>Firebase Anonymous Authentication</strong> — varje installation
+      tilldelas automatiskt ett unikt anonymt ID utan att du behöver skapa ett konto
+      eller uppge personuppgifter.
+      Vi använder också <strong>Firebase Crashlytics</strong> för kraschrapportering
+      och <strong>Firebase Analytics</strong> för aggregerade användningshändelser
+      utan personidentifierande data.
+    </p>
+  </section>
+
+  <section>
+    <h2><span class="num">3</span> Provperiod</h2>
+    <p>
+      Nya användare kan aktivera en kostnadsfri provperiod på <strong>14 dagar</strong>
+      med tillgång till alla premium-funktioner. Provperioden kan <strong>endast aktiveras
+      en gång</strong> per installation och berättigar inte till återbetalning efter att
+      den löpt ut.
+    </p>
+  </section>
+
+  <section>
+    <h2><span class="num">4</span> Premium-prenumeration</h2>
+    <p>
+      Appen erbjuder en valfri Premium-prenumeration via Google Play med månads-
+      eller årsbetalning. Premium ger tillgång till:
+    </p>
+    <ul>
+      <li>OB-detaljer och nettolöneuppskattning med skatteberäkning</li>
+      <li>Kvartalsvisa och historiska lönedata</li>
+      <li>Jämförelse av scheman (gemensamma lediga dagar)</li>
+      <li>Anpassade händelser (övertid, möten, sjukdag, semester m.m.)</li>
+      <li>Väderprognos integrerad i schemat</li>
+      <li>Skiftpåminnelser som push-notiser</li>
+      <li>Skiftfärgsanpassning</li>
+    </ul>
+    <p>
+      Prenumerationen <strong>förnyas automatiskt</strong> tills den sägs upp minst
+      24 timmar före periodens slut via Google Play-inställningar. Återbetalning
+      hanteras enligt
+      <a href="https://support.google.com/googleplay/answer/2479637" target="_blank" rel="noopener">Googles återbetalningspolicy</a>.
+    </p>
+  </section>
+
+  <section>
+    <h2><span class="num">5</span> Skiftpåminnelser</h2>
+    <p>
+      Premium-användare kan aktivera skiftpåminnelser. Appen skickar en push-notis
+      kl. 20:00 kvällen innan varje arbetsdag med information om skifttyp och
+      arbetstid. Notiserna täcker de närmaste 30 dagarna och skickas endast för
+      dagar med schemalagd arbetstid. Du kan stänga av notiser när som helst i
+      appens inställningar eller i Android-systemet.
+    </p>
+  </section>
+
+  <section>
+    <h2><span class="num">6</span> Väderprognos</h2>
+    <p>
+      Appen hämtar väderdata från <strong>SMHI Open Data</strong> (primär källa)
+      och <strong>Open-Meteo</strong> (reservkälla). Båda är öppna och kostnadsfria
+      tjänster — vi skickar inga personuppgifter, enbart den valda ortens koordinater.
+    </p>
+  </section>
+
+  <section>
+    <h2><span class="num">7</span> Lön- och OB-beräkningar</h2>
+    <div class="callout">
+      OB-ersättning beräknas enligt <strong>Röda avtalet § 7 Mom 4</strong>
+      (Stål- och metallindustrin), giltigt 1 april 2025 – 31 mars 2027. Lön- och
+      skatteberäkningar är <em>uppskattningar</em> — kontrollera alltid mot din
+      lönespecifikation och arbetsgivare.
+    </div>
+    <p>
+      Faktorer som bonusar, sjukavdrag och specifika kollektivavtalsregler kan skilja
+      sig från appens beräkningar. Appen ansvarar inte för ekonomiska beslut fattade
+      utifrån dessa uppskattningar.
+    </p>
+  </section>
+
+  <section>
+    <h2><span class="num">8</span> Anpassade händelser</h2>
+    <p>
+      Anpassade händelser lagras <strong>enbart lokalt</strong> på din enhet.
+      Vid avinstallation eller fabriksåterställning raderas dessa data permanent.
+      Vi erbjuder för närvarande ingen molnsynkronisering av anpassade händelser.
+    </p>
+  </section>
+
+  <section>
+    <h2><span class="num">9</span> Ansvarsbegränsning</h2>
+    <p>
+      Appen tillhandahålls "i befintligt skick" utan garantier. Vi ansvarar inte
+      för ekonomisk skada, felaktiga schemauppgifter eller beräkningsfel.
+      Skiftscheman är baserade på officiella rotationsscheman — avvikelser kan
+      förekomma vid schemaändringar eller driftstörningar.
+    </p>
+  </section>
+
+  <section>
+    <h2><span class="num">10</span> Immateriella rättigheter</h2>
+    <p>
+      Allt innehåll i appen — design, kod och texter — tillhör Skiftschema.
+      Du får inte kopiera, modifiera eller distribuera appen utan skriftligt tillstånd.
+    </p>
+  </section>
+
+  <section>
+    <h2><span class="num">11</span> Ändringar av villkoren</h2>
+    <p>
+      Vi kan uppdatera dessa Villkor när som helst. Väsentliga ändringar meddelas
+      via appen eller Google Play. Fortsatt användning innebär att du godkänner
+      de uppdaterade Villkoren.
+    </p>
+  </section>
+
+  <hr class="divider" />
+
+  <div class="contact-box">
+    <strong style="display:block; margin-bottom:0.5rem; color:#fff;">Kontakt</strong>
+    Frågor om dessa Villkor? Kontakta oss på
+    <a href="mailto:abdik1015@gmail.com">abdik1015@gmail.com</a>.
+  </div>
+
+</div>
+
+<footer>
+  <a href="https://abdik1015.github.io/skiftschema-privacy/">Integritetspolicy</a>
+  &nbsp;&middot;&nbsp;
+  <a href="https://skiftschema.github.io/legal/terms/">Användarvillkor</a>
+  &nbsp;&middot;&nbsp;
+  &copy; 2026 Skiftschema
+</footer>
+
+</body>
+</html>
